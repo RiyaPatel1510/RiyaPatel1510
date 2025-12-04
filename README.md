@@ -89,7 +89,7 @@ Reduced unauthorized logins by **30%** across 10+ services.
 ## 📫 Connect With Me
 
 📧 **riyapatel5607@gmail.com**  
-🔗 **LinkedIn:** *(https://www.linkedin.com/in/riyapatel1510/)*  
+🔗 **LinkedIn:** *https://www.linkedin.com/in/riyapatel1510/*  
  
 
 ---
