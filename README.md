@@ -1,106 +1,105 @@
-
 # 👋 Hi, I'm Riya Patel  
+### SOC Analyst | Threat Detection | Incident Response | Cloud Security
 
-**🎯 Cybersecurity & SOC Analyst | CompTIA CySA+ | CompTIA Security+ | CCNA | SC-200 | SC-300   
-📍 Charlotte, NC | 🌐 [LinkedIn](https://www.linkedin.com/in/riyapatel1510) | ✉️ riap1510@gmail.com  
+I'm a Security Operations Analyst with **4+ years** of hands-on experience defending enterprise environments through proactive monitoring, threat hunting, and incident response.  
+I work extensively with **SIEM/EDR platforms**, perform deep-dive investigations, automate workflows, and strengthen cloud/on-prem security posture using industry frameworks like **MITRE ATT&CK** and **NIST**.  
 
----
-
-## 🧠 About Me  
-I’m a **CySA+ certified Cybersecurity Analyst** with 3+ years of hands-on experience securing hybrid **Windows + Azure** environments.  
-I specialize in **SOC operations, incident response, vulnerability management, and SIEM automation** — with a proven record of cutting **false positives by 40%**, reducing **MTTR by 30%**, and improving **data protection posture by 60%**.  
-
-I enjoy solving real-world security problems by combining analytics, scripting, and automation — translating complex detections into **actionable intelligence aligned with MITRE ATT&CK, ISO 27001, and NIST CSF**.  
+My mission is simple:  
+**Detect earlier. Respond faster. Automate smarter. Strengthen continuously.**
 
 ---
 
-## ⚙️ Core Technical Skills  
+## 🔒 About Me
 
-### 🛡️ Security Operations  
-- SIEM (Splunk, Kibana) | Incident Response | Threat Hunting | Digital Forensics  
-- DLP, Firewall & VPN Management | Log Analysis | Threat Intelligence  
-- Playbook Design | ServiceNow Ticketing | SecurityOnion  
-
-### 🧩 Vulnerability & Risk Management  
-- Nessus | Qualys | OpenVAS | Patch Validation | Risk Reporting  
-
-### 💻 Programming & Automation  
-- Python | PowerShell | Bash | Regex | YARA | Security Automation  
-- Infrastructure as Code (Terraform)  
-
-### ☁️ Cloud & IAM  
-- Microsoft Azure | AWS | Azure AD | Active Directory | RBAC | OAuth 2.0 | PAM  
-
-### 🧾 Frameworks & Standards  
-- MITRE ATT&CK | NIST CSF | ISO 27001 | Zero Trust  
+- 🛡️ SOC Analyst experienced across Splunk, QRadar, Sentinel, Defender, Cortex XSIAM, SentinelOne, CrowdStrike  
+- 🔍 Skilled in threat hunting, malware analysis, IOC research, and vulnerability remediation  
+- ☁️ Strong in Azure, AWS, IAM, network security, firewalls, and API protection  
+- 🧪 Love breaking down attacks, identifying weak points, and tuning detections  
+- ⚙️ Build automation using Python, PowerShell, and SOAR playbooks  
+- 📝 Maintain audit-ready IR documentation for SOX, GDPR, ISO 27001  
 
 ---
 
-## 💼 Professional Experience  
+## 🧠 Technical Skills
 
-**Cybersecurity Analyst (Teaching Assistant)**  
-*University of North Carolina at Charlotte* — *Aug 2023 – May 2025*  
-- Managed SIEM pipelines (Splunk/Kibana) and vulnerability scans across a 1,000-user hybrid network  
-- Implemented DLP and firewall rules to cut data loss by 60% and reduce incident triage time by 30%  
-- Delivered MITRE ATT&CK-based IR training for 25 analysts and boosted the university’s security score by 40%  
-
-**Security Analyst**  
-*Kintu Design Pvt. Ltd.* — *Nov 2022 – Jul 2023*  
-- Tuned SIEM detections, reducing false positives by 30%  
-- Closed 50+ critical vulnerabilities and automated PowerShell-based remediation workflows  
-- Produced incident documentation and posture reports mapped to NIST CSF  
-
-**Independent Security Consultant**  
-*Freelance (Hybrid / Remote)* — *Jun 2019 – Jun 2021*  
-- Secured SMB infrastructures with VPNs, VLANs, and endpoint hardening, cutting unauthorized access by 60%  
-- Performed intrusion detection using Splunk & Wireshark and delivered Zero-Trust recommendations  
+**Security Operations:** Incident Response, Alert Triage, Threat Hunting, Forensics  
+**Platforms:** Splunk, QRadar, Microsoft Sentinel, Defender, SentinelOne, CrowdStrike  
+**Cloud & Network:** Azure, AWS, Active Directory, IAM, TCP/IP, VPN, Firewalls  
+**Automation:** Python, PowerShell, SOAR workflows, Playbooks  
+**Compliance:** SOX | GDPR | ISO 27001  
+**Frameworks:** MITRE ATT&CK, NIST  
 
 ---
 
-## 🧪 Notable Projects  
+## 🏢 Professional Experience
 
-| 🔬 Project | 💡 Description | 🧰 Tech Stack |
-|-------------|----------------|----------------|
-| **Modular Malware Reverse Engineering** | Reverse-engineered 5+ malware samples using Hybrid Analysis; extracted C2/IPs, process injection, and IoCs for threat intel feeds | Python, YARA, Hybrid Analysis |
-| **Zero-Trust API Monitoring (Azure)** | Enforced OAuth 2.0 via APIM and AAD for 500+ users; blocked 15+ unauthorized calls, cutting incidents by 40% | Azure AD, APIM, OAuth 2.0, PowerShell |
-| **SOC Threat Intel Dashboard** | Correlated malware IoCs with SIEM alerts to improve detection accuracy and reduce response time | Splunk Enterprise, MITRE ATT&CK |
-| **Incident Response Playbooks** | Authored standardized SOPs for phishing, malware, and privilege abuse cases; improved escalation consistency and MTTR | PowerShell, ServiceNow, NIST CSF |
-| **Vulnerability Posture Tracking** | Built Nessus-driven remediation reports for leadership; mapped vulnerabilities to risk categories and improved patch SLAs | Nessus, Excel, Python |
-| **Enterprise SSO via Kerberos/LDAP** | Deployed Kerberos + OpenLDAP with TLS across 10+ services; reduced unauthorized logins by 30% and improved compliance | Kerberos, LDAP, TLS |
-| **Web-App Penetration Testing** | Probed 50+ applications with Burp Suite and OWASP ZAP; resolved 85% of critical SQLi, XSS, and CSRF vulnerabilities pre-release | Burp Suite, OWASP ZAP, Metasploit |
-| **VPN Traffic Hardening** | Designed Bash-based VPN tunnels, analyzed TCP/IP threats, and improved firewall performance by 25% | Bash, Wireshark, OpenVPN |
-| **Malware Detection Automation** | Automated static and dynamic analysis pipelines for malware samples; generated detection YARA signatures and threat reports | Python, YARA, Hybrid Analysis |
-| **Threat Simulation & Response Framework** | Automated adversary simulations aligned with MITRE ATT&CK to validate SIEM detection coverage | Splunk, PowerShell, MITRE ATT&CK |
-| **IAM Policy Auditor** | Scripted PowerShell tool to audit and remediate excessive Azure AD privileges, enforcing least privilege and Zero Trust | PowerShell, Azure AD |
-| **Phishing Detection & Triage Pipeline** | Built Python-based email header analyzer and IOC lookup automation to triage phishing alerts faster | Python, Regex, VirusTotal API |
+### **🔹 SOC Analyst — Goldman Sachs**
+- Reduced SIEM/EDR false positives by **35%**  
+- Strengthened containment strategies, reducing impact by **40%**  
+- Automated alert triage/reporting — **20% manual time saved**  
+- Performed deep-dive IR using logs across network, endpoints & apps  
+- Supported SOX/GDPR audits with structured reporting  
 
----
+### **🔹 SOC Analyst — Wipro**
+- Cut false positives by **30%** across multiple SIEM/XDR tools  
+- Conducted investigations & threat hunting using MITRE sequences  
+- Prevented **40%** of potential breaches with proactive containment  
+- Automated SOAR workflows improving analyst productivity  
 
-## 🎓 Education  
-
-**M.S. in Cybersecurity**  
-*University of North Carolina at Charlotte* — *May 2025*  
-
-**B.Tech in Computer Science and Engineering**  
-*Charotar University of Science and Technology, India*  
+### **🔹 Cybersecurity Analyst — Cybage Software**
+- Stopped **35% of threats pre-escalation** via SIEM/EDR monitoring  
+- Performed VA/PT on enterprise apps (BurpSuite, ZAP, Cobalt)  
+- Boosted patch compliance by **30%** across client infrastructure  
 
 ---
 
-## 📜 Certifications  
+## 🚀 Projects
 
-- 🛡️ **CompTIA CySA+** (2025)  
-- 🔐 **SC-200** (Microsoft Security Operations Analyst, 2024)  
-- 🧭 **SC-300** (Identity & Access Administrator, 2025 – Coursework Equivalent)  
-- 💻 **CompTIA Pentest+**, **CompTIA Security+**, **CCNA**  (2025 – Coursework Equivalent)
+### **🔍 Malware Reverse Engineering**
+Extracted IoCs, C2 servers, and malicious behaviors from 5+ samples.
+
+### **🛡️ Zero-Trust API Monitoring (Azure)**
+Implemented OAuth 2.0 security → blocked 15+ unauthorized calls; reduced incidents by **40%**.
+
+### **🕵️ Web-App Penetration Testing**
+Tested 50+ apps, eliminating **85% critical vulnerabilities** (SQLi, XSS, CSRF).
+
+### **🌐 VPN Traffic Hardening**
+Enhanced firewall performance by **25%** through traffic analysis and tunnel optimization.
+
+### **🔐 Kerberos/LDAP SSO Deployment**
+Reduced unauthorized logins by **30%** across 10+ services.
 
 ---
 
-## 🤝 Connect with Me  
+## 🎓 Education & Certifications
 
-💼 [LinkedIn →](https://www.linkedin.com/in/riyapatel1510)  
-📧 riap1510@gmail.com  
+**Master’s in Cybersecurity** — UNC Charlotte (May 2025)  
+**Bachelor’s in CSE** — CHARUSAT, India  
 
-> “Cybersecurity is not a one-time project — it’s a mindset of continuous defense.”  
+**Certifications:**  
+- CompTIA CySA+  
+- Microsoft SC-300 (Coursework Equivalent)  
+- CompTIA Security+ (Coursework Equivalent)  
+- CCNA (Coursework Equivalent)  
+- Microsoft SC-200  
 
 ---
 
+## 📫 Connect With Me
+
+📧 **riyapatel5607@gmail.com**  
+🔗 **LinkedIn:** *(https://www.linkedin.com/in/riyapatel1510/)*  
+ 
+
+---
+
+## ⭐ Current Focus
+- Detection engineering  
+- Cloud security automation  
+- Expanding threat-hunting notebooks  
+- Building SOC/IR playbooks & dashboards  
+
+---
+
+### Thanks for visiting — feel free to explore my repositories!  
